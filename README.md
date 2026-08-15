@@ -163,7 +163,7 @@ As vozes e demais arquivos de áudio permanecem originais.
 Esta tradução foi preparada para:
 
 ```text
-Bloodwash 1.0.2
+Bloodwash
 ```
 
 Outras versões podem possuir diferenças nos arquivos internos do jogo.
@@ -204,7 +204,7 @@ avise no Discord.
 
 ### 💬 Discord
 
-**https://discord.gg/uFEwSMwUYb**
+**<https://discord.gg/uFEwSMwUYb>**
 
 Se possível, envie uma **captura de tela** mostrando o problema e informe em qual parte do jogo aconteceu.
 
@@ -257,9 +257,9 @@ Este projeto distribui somente os arquivos modificados necessários para disponi
 
 # 🩸 📼 🩸
 
-### A lavanderia continua aberta.
+### A lavanderia continua aberta
 
-### O problema é descobrir quem mais está lá dentro.
+### O problema é descobrir quem mais está lá dentro
 
 **Bloodwash em Português Brasileiro 🇧🇷**
 

@@ -251,6 +251,12 @@ Este projeto distribui somente os arquivos modificados necessários para disponi
 
 **É necessário possuir uma cópia legítima de Bloodwash para utilizar esta tradução.**
 
+## Licença
+
+O conteúdo original da tradução e a documentação, no que o projeto pode licenciar, seguem a [CC BY-NC-SA 4.0](./LICENSE): dê créditos e indique alterações, use sem fins comerciais e compartilhe adaptações sob a mesma licença ou uma compatível autorizada.
+
+Textos, imagens, marcas e demais recursos do jogo pertencem aos seus titulares.
+
 ---
 
 <div align="center">
